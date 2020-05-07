@@ -28,7 +28,8 @@ Extendable class for sending a method to call with a protobuf and handling unity
 * `virtual void newConnection(string ID)` used to create new data structures when a Unity client connects
 
 **Extended Classes:**
-* ``
-* ``
-* ``
+* `CommandBufferRoute` Route for getCommand protobuf gets command out of CommandBuffer
+* `CommandHolderRoute` Route for commandChange protobuf updates CommandHolder
+* `UnityClientListRoute` Route for unityInfo protobuf updates UnityClientList
+* `UnityDataRoute` Route for datalist protobuf updates UnityDataHolder
 
